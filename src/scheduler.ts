@@ -1,7 +1,7 @@
 import cron from 'node-cron';
 import { automationQueue } from './queue';
 
-cron.schedule('*/5 * * * *', async () => {
+cron.schedule('*/15 * * * *', async () => {
   await automationQueue.add('rocklin-brewfest-eventbrite', {
     automationName: 'rocklin-brewfest-eventbrite',
     input: {
