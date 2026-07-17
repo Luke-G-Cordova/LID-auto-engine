@@ -11,6 +11,10 @@ const automations: Record<string, (input: any) => Promise<any>> = {
       await import('./automations/rocklin-brewfest-eventbrite');
     return automation.run(input);
   },
+  'ghl-contact-enrichment': async (input) => {
+    const automation = await import('./automations/ghl-contact-enrichment');
+    return automation.run(input);
+  },
 };
 
 new Worker(

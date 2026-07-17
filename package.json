@@ -9,6 +9,7 @@
     "dev:worker": "tsx src/worker.ts",
     "dev:scheduler": "tsx src/scheduler.ts",
     "build": "tsup",
+    "test": "tsx --test tests/zoom-ghl-meeting-followup.test.ts tests/ghl-contact-enrichment.test.ts",
     "start": "node dist/server.js",
     "start:server": "node dist/server.js",
     "start:worker": "node dist/worker.js",
